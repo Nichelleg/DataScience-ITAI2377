@@ -4,7 +4,6 @@
 Bachelor of Applied Technology — Applied AI & Robotics  
 Houston City College | Fall 2026  
 **Instructor:** Professor Karthik Rajan  
-**Course Status:** In Progress
 
 ---
 
