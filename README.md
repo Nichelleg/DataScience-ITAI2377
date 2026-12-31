@@ -72,12 +72,12 @@ This repository serves two purposes:
 The following projects were completed collaboratively as part of Team Insight.
 
 | Assignment | Project | Technical Focus |
-|------------|---------|-----------------|--------|
-| Group Lab 02 | Data Science Panel Presentation | Machine learning, deep learning, preprocessing, feature scaling, embeddings, and data leakage ||
-| Group Lab 03 | The XLE Recovery Play | Financial data analysis, regression, investment evaluation, and risk assessment ||
-| Group Lab 04 | ReversePsychology AI — NVIDIA Time-Series Preprocessing | Time-series gaps, forward filling, chronological data preparation, and look-ahead lekage ||
-| Group Lab 05 | Data Preprocessing for Generative AI | Text preprocessing, GloVe, BERT, cosine similarity, statistical comparison, and validation ||
-| Midterm | Data Science Midterm Project||
+|------------|---------|-----------------|
+| Group Lab 02 | Data Science Panel Presentation | Machine learning, deep learning, preprocessing, feature scaling, embeddings, and data leakage |
+| Group Lab 03 | The XLE Recovery Play | Financial data analysis, regression, investment evaluation, and risk assessment |
+| Group Lab 04 | ReversePsychology AI — NVIDIA Time-Series Preprocessing | Time-series gaps, forward filling, chronological data preparation, and look-ahead lekage |
+| Group Lab 05 | Data Preprocessing for Generative AI | Text preprocessing, GloVe, BERT, cosine similarity, statistical comparison, and validation |
+| Midterm | Data Science Midterm Project|
 
 ---
 
