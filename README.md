@@ -77,9 +77,7 @@ The following projects were completed collaboratively as part of Team Insight.
 | Group Lab 03 | The XLE Recovery Play | Financial data analysis, regression, investment evaluation, and risk assessment | Completed |
 | Group Lab 04 | ReversePsychology AI — NVIDIA Time-Series Preprocessing | Time-series gaps, forward filling, chronological data preparation, and look-ahead leakage | Completed |
 | Group Lab 05 | Data Preprocessing for Generative AI | Text preprocessing, GloVe, BERT, cosine similarity, statistical comparison, and validation | Completed |
-| Midterm | Data Science Midterm Project | Documentation pending | To be updated |
-
-*Project reports, notebooks, presentations, and supporting materials will be added as they are organized.*
+| Midterm | Data Science Midterm Project
 
 ---
 
