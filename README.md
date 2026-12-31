@@ -1,7 +1,7 @@
 # Data Science in AI | ITAI 2377
 
 **Nichelle Graf**  
-Bachelor of Applied Technology — Applied AI & Robotics  
+Bachelor of Applied Technology — AI & Robotics  
 Houston City College | Fall 2026  
 **Instructor:** Professor Karthik Rajan  
 
@@ -86,8 +86,7 @@ The following projects were completed collaboratively as part of Team Insight.
 ## Group Lab 03: The XLE Recovery Play
 
 **Project:** Drawing Insights from Data to Make Money Decisions  
-**Status:** Completed  
-**Team:** Crystal Insight
+**Team:** Crystal Insight (fictional team for assignment)
 
 ### Project Overview
 
@@ -140,7 +139,6 @@ Effective data science requires understanding the business context, evaluating r
 ## Group Lab 04: ReversePsychology AI — NVIDIA Time-Series Preprocessing
 
 **Project:** Designing a Beginner Data Science Lab  
-**Status:** Completed  
 **Team:** Team Insight
 
 ### Project Overview
@@ -151,7 +149,7 @@ The project used historical NVIDIA (NVDA) stock data to teach beginning students
 
 ### Technical Implementation
 
-The student lab demonstrated:
+The lab demonstrated:
 
 - Importing and examining historical NVIDIA stock data.
 - Identifying weekends and market holidays as structural gaps.
@@ -165,9 +163,7 @@ The student lab demonstrated:
 
 ### My Contributions
 
-My individual work focused on technical validation, instructional design, and project coordination.
-
-I:
+My individual work focused on technical validation, instructional design, and project coordination:
 
 - Helped restructure the project documentation to distinguish the team's assignment from the student-facing lab.
 - Reviewed the public dataset and identified inconsistencies between the original notebook and the required CSV dataset.
@@ -188,7 +184,6 @@ An effective learning experience must also provide accessible data, clear instru
 
 ## Group Lab 05: Data Preprocessing for Generative AI
 
-**Status:** Completed  
 **Team:** Team Insight
 
 ### Project Overview
@@ -254,8 +249,8 @@ This project reinforced the distinction between verification, validation, and re
 ---
 
 ## Group Lab 02: Data Science Panel Presentation
+**Team:** Team Insight
 
-**Status:** Completed  
 **Format:** Collaborative panel presentation
 
 ### Project Overview
@@ -286,15 +281,9 @@ The project emphasized communicating technical concepts clearly to an audience r
 
 ---
 
-## Data Science Midterm
+## Data Science Midterm & Final Project
 
-**Status:** Documentation pending
-
-Midterm project documentation and supporting materials will be added after review.
-
----
-
-## Learning Objectives
+### Learning Objectives
 
 Through this course, I am developing the ability to:
 
